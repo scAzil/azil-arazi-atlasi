@@ -1,4 +1,12 @@
-# Arazi Atlası — hazır havza verileri
+# Arazi Atlası — hazır havza verileri (tarihsel kayıt)
+
+> **Dağıtım beklemede — güncel durum (28 Aralık 2026):** Aşağıdaki kaynak açıklaması yalnızca eski uygulamanın tarihsel veri kökenini belgelemektedir. Beş eski GeoJSON dosyası mevcut kaynak ağaçlarından kaldırılmıştır. SYGM verilerinin ve o sınırla kesilmiş OSM türevlerinin yeniden dağıtım izni teyit edilmemiştir; aşağıdaki eski yeniden kullanım/uygulama davranışı ifadeleri güncel izin veya özellik açıklaması değildir. Bu geometriyi bundan sonra internetten çekmeyin, yeniden oluşturmayın veya kamuya açık şekilde dağıtmayın. Kullanıcıların kendi arşivindeki kayıtlar ve katmanlar değiştirilmez.
+>
+> Yeni **SENTETİK örnek katmanlar** düğmesi, uygulamanın içine özgün olarak yazılmış, yaklaşık 0° boylam / 0° enlem civarındaki basit bir hayalî alan ve çizgiyi ekler. Gerçek havza, akarsu, su yapısı veya kurum verisi değildir; herhangi bir ağ isteğiyle veri almaz. Katman listesinde **Yaklaş** düğmesiyle görülebilir. Yardımcı eğitim örneğidir; gerçek saha kararı için kullanılmaz.
+>
+> Bu değişiklik sadece kaynak kodudur. Yeni paket hazırlamadan önce temiz kaynaktan derleme, tüm paketlerin (ZIP/APK ve iç ASAR) beş eski veri dosyası ile eski kuruma ait gömülü geometriyi içermediğinin doğrulanması, tüm üçüncü taraf lisans/atıf metinlerinin tamamlanması, temiz arşivle gerçek uygulama testi ve yayın onayı gerekir. Eski paketler yeniden yayımlanmaz.
+
+---
 
 Kaynak alımı: **7 Ekim 2026**. Bu dosyalar tarihli gösterim kopyalarıdır; canlı su seviyesi, debi veya doluluk verisi değildir. Kaynak kurumların uygulamayı onayladığı anlamına gelmez.
 
