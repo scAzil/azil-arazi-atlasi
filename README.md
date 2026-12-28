@@ -1,5 +1,7 @@
 # AZiL Arazi Atlası — Windows
 
+[AZiL proje kataloğu](https://github.com/scAzil/azil-assets/blob/main/PORTFOLIO.md) · [Web sitesi](https://sbncifci.tr.gg/)
+
 Arazi, CBS, proje/ziyaret ve saha fotoğraflarını yerel arşivde birleştiren AZiL masaüstü uygulaması.
 
 ## Önceki kararlı sürüm
