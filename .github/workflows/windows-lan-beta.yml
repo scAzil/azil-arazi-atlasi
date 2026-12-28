@@ -16,6 +16,8 @@ permissions:
 
 jobs:
   windows-build:
+    # Distribution hold: prior package/data rights and third-party notices require review.
+    if: ${{ false }}
     runs-on: windows-2022
     timeout-minutes: 35
     steps:
