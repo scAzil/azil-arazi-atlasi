@@ -1,5 +1,7 @@
 # AZiL Arazi Atlası — Windows
 
+> **Dağıtım duraklatıldı (28 Aralık 2026):** Eski Windows kaynak ZIP ve dağıtım paketlerinde hazır havza verilerinin yeniden kullanım koşulları inceleniyor. Kaynak kodu korunuyor; yeni paket tamamlanana kadar eski paketi yeniden dağıtmayın. [Durum ve veri kaynakları](DISTRIBUTION_STATUS.md).
+
 [AZiL proje kataloğu](https://github.com/scAzil/azil-assets/blob/main/PORTFOLIO.md) · [Web sitesi](https://sbncifci.tr.gg/)
 
 Arazi, CBS, proje/ziyaret ve saha fotoğraflarını yerel arşivde birleştiren AZiL masaüstü uygulaması.

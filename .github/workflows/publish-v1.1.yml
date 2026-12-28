@@ -14,6 +14,8 @@ permissions:
 
 jobs:
   release:
+    # Distribution hold: prior package/data rights and third-party notices require review.
+    if: ${{ false }}
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
